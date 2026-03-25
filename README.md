@@ -1,11 +1,12 @@
 # Hi, I'm Minh-Tam
 
 <p align="center">
-  <img src="assets/logo.png" width="120" alt="Infinity Cloud">
+  <img src="assets/logo.png" width="400" alt="Infinity Cloud">
+  <br><br>
+  <strong>AI Systems Architect</strong> · <strong>Inventor</strong> · <strong>Musician</strong>
+  <br>
+  <em>Switzerland</em>
 </p>
-
-**AI Systems Architect** · **Inventor** · **Musician**
-*Infinity Cloud · Switzerland*
 
 ---
 
